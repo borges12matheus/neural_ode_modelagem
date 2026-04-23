@@ -1,0 +1,7 @@
+Modelo: NeuralODEForceModel
+Tempo de treinamento: 3159.941505 s
+Tempo de inferência Neural ODE: 0.489203 s
+RMSE Deslocamento: 0.824121
+MAE Deslocamento: 0.742294
+RMSE Velocidade: 0.987225
+MAE Velocidade: 0.881568
